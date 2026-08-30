@@ -4,8 +4,9 @@ Simple Library Sys that helps to add books, searching for them, maintains info a
 # Tech Stack
 - python
 - ruff tool
-- pre-commit tool
+- pre-commit
 - github actions
+
 
 
 #### Next steps:
